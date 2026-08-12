@@ -1,0 +1,41 @@
+{
+  "name": "aura-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "worker:proactive": "tsx scripts/proactive-worker.ts",
+    "worker:proactive:dry": "tsx scripts/proactive-worker.ts --dry-run",
+    "worker:scheduler": "tsx scripts/scheduler.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.39",
+    "@ai-sdk/openai": "^4.0.36",
+    "@ai-sdk/react": "^4.0.61",
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.112.2",
+    "@types/node-cron": "^3.0.11",
+    "ai": "^7.0.58",
+    "lucide-react": "^1.30.0",
+    "next": "14.2.35",
+    "next-pwa": "^5.6.0",
+    "node-cron": "^4.6.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.23.11",
+    "typescript": "^5"
+  }
+}
